@@ -9,7 +9,7 @@
 Building scalable web applications, exploring backend engineering, and contributing to open-source software.
 
 <p>
-  <a href="https://github.com/flash-5151">
+  <a href="https://github.com/chakri-1515">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/chakri-bandi-a457ab382">
@@ -72,15 +72,15 @@ Responsive e-commerce web application implementing product browsing, authenticat
 - Wrote targeted **Jest** regression tests with parser/assertion validation and 100% patch coverage.
 - Followed strict minimal-diff practices, ESLint/Prettier checks, and DCO-signed commit workflows.
 
-🔗 **[View My Pull Requests](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Aflash-5151)**
+🔗 **[View My Pull Requests](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Achakri-1515)**
 
 ---
 
 ## GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-lemon-two-85.vercel.app/api?username=flash-5151&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Chakri's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-lemon-two-85.vercel.app/api/top-langs/?username=flash-5151&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats-lemon-two-85.vercel.app/api?username=chakri-1515&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Chakri's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-lemon-two-85.vercel.app/api/top-langs/?username=chakri-1515&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
 </div>
 
 ---
@@ -89,7 +89,7 @@ Responsive e-commerce web application implementing product browsing, authenticat
 
 Open to open-source collaboration, internships, and software engineering opportunities.
 
-- **GitHub:** [github.com/flash-5151](https://github.com/flash-5151)
+- **GitHub:** [github.com/flash-5151](https://github.com/chakri-1515)
 - **LinkedIn:** [linkedin.com/in/chakri-bandi-a457ab382](https://www.linkedin.com/in/chakri-bandi-a457ab382)
 - **Email:** [bandichakri15@gmail.com](mailto:bandichakri15@gmail.com)
 

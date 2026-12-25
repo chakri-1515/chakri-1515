@@ -89,7 +89,7 @@ Responsive e-commerce web application implementing product browsing, authenticat
 
 Open to open-source collaboration, internships, and software engineering opportunities.
 
-- **GitHub:** [github.com/flash-5151](https://github.com/chakri-1515)
+- **GitHub:** [github.com/chakri-1515](https://github.com/chakri-1515)
 - **LinkedIn:** [linkedin.com/in/chakri-bandi-a457ab382](https://www.linkedin.com/in/chakri-bandi-a457ab382)
 - **Email:** [bandichakri15@gmail.com](mailto:bandichakri15@gmail.com)
 
